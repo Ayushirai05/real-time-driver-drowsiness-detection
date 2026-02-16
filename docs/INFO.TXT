@@ -1,0 +1,22 @@
+Database : https://beta.sqliteviewer.app/database.db/table/sessions
+Starting the production server : 
+waitress-serve --host=0.0.0.0 --port=8080 app:app
+http://localhost:8080
+
+
+Path for :
+haarcascade file : C:\Users\patha\OneDrive\Desktop\Real-Time-Drowsiness-Detection-System\detection\haarcascade_frontalface_default.xml
+Alert sound: C:\Users\patha\OneDrive\Desktop\Real-Time-Drowsiness-Detection-System\static\sounds\Alert.wav
+Shape Predictor: C:\Users\patha\OneDrive\Desktop\Real-Time-Drowsiness-Detection-System\shape_predictor_68_face_landmarks.dat
+
+pip install -r requirements.txt
+
+INSTALL DLIB WHEEL FILE:
+pip install "C:\Users\patha\OneDrive\Desktop\Real-Time-Drowsiness-Detection-System\dlib-19.24.6-cp310-cp310-win_amd64.whl"
+
+
+FOR BACKEND:
+
+py -3.10 -m venv faceenv
+faceenv\Scripts\activate
+python drowsiness_yawn.py --alarm Alert.wav
